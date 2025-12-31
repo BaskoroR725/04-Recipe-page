@@ -13,7 +13,6 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
   - [What I learned](#what-i-learned)
 - [Author](#author)
 
-
 ## Overview
 
 ### The challenge
@@ -41,8 +40,8 @@ The challenge was to build out a recipe page and get it looking as close to the 
 
 ### Links
 
-- Solution URL: [Add your GitHub repo link here]
-- Live Site URL: [Add your live site link here, e.g., GitHub Pages]
+- Solution URL: [https://github.com/BaskoroR725/04-Recipe-page.git](https://github.com/BaskoroR725/04-Recipe-page.git)
+- Live Site URL: [https://baskoror725.github.io/04-Recipe-page/](https://baskoror725.github.io/04-Recipe-page/)
 
 ## My process
 
@@ -87,4 +86,3 @@ Another highlight was using clamp() to create typography that adapts to the scre
 ### Author
 
 Baskoro Ramadhan
-
